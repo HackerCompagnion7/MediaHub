@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PortScanner</string>
+    <string name="splash_subtitle">TCP Port Scanner Tool</string>
+    <string name="config_title">Configuracion del escaneo</string>
+    <string name="hint_ip">IP objetivo</string>
+    <string name="hint_port_start">Puerto inicial (1-65535)</string>
+    <string name="hint_port_end">Puerto final (1-65535)</string>
+    <string name="hint_timeout">Timeout (ms)</string>
+    <string name="hint_threads">Hilos concurrentes</string>
+    <string name="label_service_detection">Detectar servicio (banner grabbing)</string>
+    <string name="btn_local_ip">Mi IP local</string>
+    <string name="btn_start">Iniciar escaneo</string>
+    <string name="btn_stop">Detener</string>
+    <string name="btn_export">Exportar resultados</string>
+    <string name="progress_scanning">Escaneando… 0%%</string>
+    <string name="progress_done">Escaneo completado</string>
+    <string name="no_results">No hay resultados aun.\nConfigura los parametros y pulsa Iniciar escaneo.</string>
+    <string name="status_open">ABIERTO</string>
+    <string name="status_closed">CERRADO</string>
+    <string name="status_filtered">FILTRADO</string>
+    <string name="service_unknown">Desconocido</string>
+    <string name="error_invalid_ip">IP no valida. Usa formato x.x.x.x</string>
+    <string name="error_invalid_port">El puerto debe estar entre 1 y 65535</string>
+    <string name="error_port_range">El puerto inicial debe ser menor o igual al final</string>
+    <string name="error_invalid_timeout">El timeout debe ser un numero positivo</string>
+    <string name="error_invalid_threads">Los hilos deben estar entre 1 y 200</string>
+    <string name="export_success">Resultados exportados a %1$s</string>
+    <string name="export_fail">Error al exportar los resultados</string>
+    <string name="permission_denied">Se necesita permiso de almacenamiento para exportar</string>
+    <string name="scan_stopped">Escaneo detenido por el usuario</string>
+</resources>

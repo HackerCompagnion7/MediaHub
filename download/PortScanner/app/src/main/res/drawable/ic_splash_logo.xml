@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Circulo exterior -->
+    <path
+        android:pathData="M60,10 A50,50 0 1,1 59.99,10 Z"
+        android:fillColor="#1565C0"
+        android:strokeColor="#0D47A1"
+        android:strokeWidth="2" />
+
+    <!-- Escudo / Red -->
+    <path
+        android:pathData="M60,30 L85,45 L85,70 Q85,90 60,100 Q35,90 35,70 L35,45 Z"
+        android:fillColor="#42A5F5"
+        android:fillAlpha="0.3"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round" />
+
+    <!-- Radar scan lines -->
+    <path
+        android:pathData="M60,50 L60,30"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+
+    <path
+        android:pathData="M60,50 L78,60"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+
+    <path
+        android:pathData="M60,50 L42,60"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+
+    <!-- Circulo central -->
+    <path
+        android:pathData="M60,50 m-4,0 a4,4 0 1,1 8,0 a4,4 0 1,1 -8,0"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Puertos dots -->
+    <path
+        android:pathData="M60,36 m-2,0 a2,2 0 1,1 4,0 a2,2 0 1,1 -4,0"
+        android:fillColor="#76FF03" />
+
+    <path
+        android:pathData="M74,58 m-2,0 a2,2 0 1,1 4,0 a2,2 0 1,1 -4,0"
+        android:fillColor="#76FF03" />
+
+    <path
+        android:pathData="M46,58 m-2,0 a2,2 0 1,1 4,0 a2,2 0 1,1 -4,0"
+        android:fillColor="#FF5722" />
+
+</vector>
