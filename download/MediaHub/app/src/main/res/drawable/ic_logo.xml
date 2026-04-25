@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Círculo exterior -->
+    <path
+        android:pathData="M60,10 A50,50 0 1,1 59.99,10 Z"
+        android:fillColor="#BB86FC" />
+
+    <!-- Círculo interior sutil -->
+    <path
+        android:pathData="M60,20 A40,40 0 1,1 59.99,20 Z"
+        android:fillColor="#3700B3"
+        android:fillAlpha="0.3" />
+
+    <!-- Letra M -->
+    <path
+        android:pathData="M33,80 L33,42 L60,60 L87,42 L87,80"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent" />
+
+</vector>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MediaHub</string>
+    <string name="tab_local">Local</string>
+    <string name="tab_iptv">IPTV</string>
+    <string name="btn_browse">Explorar archivos</string>
+    <string name="hint_m3u_url">URL de lista M3U</string>
+    <string name="btn_import">Importar canales</string>
+    <string name="hint_search">Buscar canal…</string>
+    <string name="channel_logo">Logo del canal</string>
+    <string name="file_icon">Icono de archivo</string>
+    <string name="play">Reproducir</string>
+    <string name="label_volume">Volumen</string>
+    <string name="label_brightness">Brillo</string>
+    <string name="no_media_files">No se encontraron archivos multimedia.\nPulsa «Explorar archivos» para seleccionar uno.</string>
+    <string name="no_channels">No hay canales importados.\nIngresa una URL M3U y pulsa «Importar».</string>
+    <string name="files_found">%1$d archivos encontrados</string>
+    <string name="channels_loaded">%1$d canales cargados</string>
+    <string name="import_success">Se importaron %1$d canales correctamente</string>
+    <string name="import_error">Error al importar la lista M3U</string>
+    <string name="download_error">Error al descargar el archivo M3U. Verifica la URL.</string>
+    <string name="permission_denied">Se necesitan permisos para acceder a los archivos</string>
+    <string name="player_error">Error de reproduccion</string>
+    <string name="menu_clear_channels">Limpiar canales</string>
+    <string name="channels_cleared">Todos los canales fueron eliminados</string>
+    <string name="channels_clear_confirm">¿Eliminar todos los canales guardados?</string>
+    <string name="yes">Si</string>
+    <string name="no">No</string>
+    <string name="stream_error">El stream no esta disponible o ha fallado</string>
+    <string name="file_not_found">Archivo no encontrado</string>
+</resources>
